@@ -1,0 +1,8 @@
+{
+  "name": "pravinedits | The Visual Vanguard",
+  "description": "High-end AI Photo & Next-Gen Video Agency defining the future of visual content. Precision in Every Pixel. Power in Every Frame.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
